@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/navigation_home" />
+            
+        <item
+            android:id="@+id/nav_explorer"
+            android:icon="@drawable/ic_folder"
+            android:title="@string/navigation_explorer" />
+            
+        <item
+            android:id="@+id/nav_favorites"
+            android:icon="@drawable/ic_favorite"
+            android:title="@string/navigation_favorites" />
+            
+        <item
+            android:id="@+id/nav_recent"
+            android:icon="@drawable/ic_recent"
+            android:title="@string/navigation_recent" />
+            
+    </group>
+
+    <item android:title="@string/settings_theme">
+        <menu>
+            <group android:checkableBehavior="single">
+                
+                <item
+                    android:id="@+id/nav_settings"
+                    android:icon="@drawable/ic_settings"
+                    android:title="@string/navigation_settings" />
+                    
+                <item
+                    android:id="@+id/nav_theme_ipn"
+                    android:icon="@drawable/ic_palette"
+                    android:title="@string/settings_theme_ipn" />
+                    
+                <item
+                    android:id="@+id/nav_theme_escom"
+                    android:icon="@drawable/ic_palette"
+                    android:title="@string/settings_theme_escom" />
+                    
+            </group>
+        </menu>
+    </item>
+
+</menu>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    
+    <!-- Tema base de la aplicación -->
+    <style name="Theme.GestorArchivos" parent="Theme.Material3.DynamicColors.DayNight">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/ipn_primary</item>
+        <item name="colorPrimaryVariant">@color/ipn_primary_variant</item>
+        <item name="colorSecondary">@color/ipn_secondary</item>
+        <item name="colorSecondaryVariant">@color/ipn_secondary_variant</item>
+        <item name="android:colorBackground">@color/ipn_background</item>
+        <item name="colorSurface">@color/ipn_surface</item>
+        <item name="colorError">@color/ipn_error</item>
+        <item name="colorOnPrimary">@color/ipn_on_primary</item>
+        <item name="colorOnSecondary">@color/ipn_on_secondary</item>
+        <item name="colorOnBackground">@color/ipn_on_background</item>
+        <item name="colorOnSurface">@color/ipn_on_surface</item>
+        <item name="colorOnError">@color/ipn_on_error</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/ipn_primary_variant</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/ipn_surface</item>
+    </style>
+    
+    <!-- Tema IPN (Guinda) -->
+    <style name="Theme.GestorArchivos.IPN" parent="Theme.Material3.DynamicColors.DayNight">
+        <item name="colorPrimary">@color/ipn_primary</item>
+        <item name="colorPrimaryVariant">@color/ipn_primary_variant</item>
+        <item name="colorSecondary">@color/ipn_secondary</item>
+        <item name="colorSecondaryVariant">@color/ipn_secondary_variant</item>
+        <item name="android:colorBackground">@color/ipn_background</item>
+        <item name="colorSurface">@color/ipn_surface</item>
+        <item name="colorError">@color/ipn_error</item>
+        <item name="colorOnPrimary">@color/ipn_on_primary</item>
+        <item name="colorOnSecondary">@color/ipn_on_secondary</item>
+        <item name="colorOnBackground">@color/ipn_on_background</item>
+        <item name="colorOnSurface">@color/ipn_on_surface</item>
+        <item name="colorOnError">@color/ipn_on_error</item>
+        
+        <item name="android:statusBarColor">@color/ipn_primary_variant</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/ipn_surface</item>
+    </style>
+    
+    <!-- Tema ESCOM (Azul) -->
+    <style name="Theme.GestorArchivos.ESCOM" parent="Theme.Material3.DynamicColors.DayNight">
+        <item name="colorPrimary">@color/escom_primary</item>
+        <item name="colorPrimaryVariant">@color/escom_primary_variant</item>
+        <item name="colorSecondary">@color/escom_secondary</item>
+        <item name="colorSecondaryVariant">@color/escom_secondary_variant</item>
+        <item name="android:colorBackground">@color/escom_background</item>
+        <item name="colorSurface">@color/escom_surface</item>
+        <item name="colorError">@color/escom_error</item>
+        <item name="colorOnPrimary">@color/escom_on_primary</item>
+        <item name="colorOnSecondary">@color/escom_on_secondary</item>
+        <item name="colorOnBackground">@color/escom_on_background</item>
+        <item name="colorOnSurface">@color/escom_on_surface</item>
+        <item name="colorOnError">@color/escom_on_error</item>
+        
+        <item name="android:statusBarColor">@color/escom_primary_variant</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/escom_surface</item>
+    </style>
+    
+    <!-- Estilos para la toolbar -->
+    <style name="Theme.GestorArchivos.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="titleTextColor">@color/white</item>
+        <item name="subtitleTextColor">@color/white</item>
+    </style>
+    
+    <!-- Estilo para el FAB -->
+    <style name="Theme.GestorArchivos.FAB" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">?attr/colorSecondary</item>
+        <item name="tint">?attr/colorOnSecondary</item>
+    </style>
+    
+    <!-- Estilo para las tarjetas -->
+    <style name="Theme.GestorArchivos.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">8dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+    </style>
+    
+    <!-- Estilo para los botones -->
+    <style name="Theme.GestorArchivos.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+    </style>
+    
+    <!-- Estilo para el texto -->
+    <style name="TextAppearance.GestorArchivos.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">?attr/colorOnBackground</item>
+    </style>
+    
+    <style name="TextAppearance.GestorArchivos.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnBackground</item>
+    </style>
+    
+    <style name="TextAppearance.GestorArchivos.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:alpha">0.6</item>
+    </style>
+    
+</resources>

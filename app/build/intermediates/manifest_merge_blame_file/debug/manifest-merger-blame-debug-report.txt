@@ -1,0 +1,262 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ipn.escom.gestorarchivos"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permisos de almacenamiento -->
+12    <!-- Para Android 10 y anteriores -->
+13    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+13-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:7:5-80
+13-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:7:22-77
+14    <uses-permission
+14-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:8:5-9:38
+15        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+15-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:8:22-78
+16        android:maxSdkVersion="29" />
+16-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:9:9-35
+17
+18    <!-- Para Android 11+ (Scoped Storage) -->
+19    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+19-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:12:5-13:40
+19-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:12:22-79
+20
+21    <!-- Permiso para acceder a todos los archivos en Android 11+ -->
+22    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+22-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:16:5-17:53
+22-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:16:22-74
+23
+24    <!-- Características requeridas -->
+25    <uses-feature
+25-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:20:5-21:36
+26        android:name="android.software.file_management"
+26-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:20:19-66
+27        android:required="false" />
+27-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:21:9-33
+28
+29    <permission
+29-->[androidx.core:core:1.10.1] C:\Users\palol\.gradle\caches\transforms-3\ce0013070c1146d3e91249c3ebfa663e\transformed\core-1.10.1\AndroidManifest.xml:22:5-24:47
+30        android:name="com.ipn.escom.gestorarchivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.10.1] C:\Users\palol\.gradle\caches\transforms-3\ce0013070c1146d3e91249c3ebfa663e\transformed\core-1.10.1\AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.10.1] C:\Users\palol\.gradle\caches\transforms-3\ce0013070c1146d3e91249c3ebfa663e\transformed\core-1.10.1\AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.ipn.escom.gestorarchivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.10.1] C:\Users\palol\.gradle\caches\transforms-3\ce0013070c1146d3e91249c3ebfa663e\transformed\core-1.10.1\AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.10.1] C:\Users\palol\.gradle\caches\transforms-3\ce0013070c1146d3e91249c3ebfa663e\transformed\core-1.10.1\AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:23:5-84:19
+36        android:name="com.ipn.escom.gestorarchivos.GestorArchivosApplication"
+36-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:24:9-50
+37        android:allowBackup="true"
+37-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:25:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.10.1] C:\Users\palol\.gradle\caches\transforms-3\ce0013070c1146d3e91249c3ebfa663e\transformed\core-1.10.1\AndroidManifest.xml:28:18-86
+39        android:dataExtractionRules="@xml/data_extraction_rules"
+39-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:26:9-65
+40        android:debuggable="true"
+41        android:extractNativeLibs="false"
+42        android:fullBackupContent="@xml/backup_rules"
+42-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:27:9-54
+43        android:icon="@mipmap/ic_launcher"
+43-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:28:9-43
+44        android:label="@string/app_name"
+44-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:29:9-41
+45        android:requestLegacyExternalStorage="true"
+45-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:30:9-52
+46        android:theme="@style/Theme.GestorArchivos" >
+46-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:31:9-52
+47
+48        <!-- Actividad principal -->
+49        <activity
+49-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:35:9-43:20
+50            android:name="com.ipn.escom.gestorarchivos.ui.main.MainActivity"
+50-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:36:13-49
+51            android:exported="true"
+51-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:37:13-36
+52            android:theme="@style/Theme.GestorArchivos" >
+52-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:38:13-56
+53            <intent-filter>
+53-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:39:13-42:29
+54                <action android:name="android.intent.action.MAIN" />
+54-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:40:17-69
+54-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:40:25-66
+55
+56                <category android:name="android.intent.category.LAUNCHER" />
+56-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:41:17-77
+56-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:41:27-74
+57            </intent-filter>
+58        </activity>
+59
+60        <!-- Actividad del explorador de archivos -->
+61        <activity
+61-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:46:9-50:77
+62            android:name="com.ipn.escom.gestorarchivos.ui.explorer.FileExplorerActivity"
+62-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:47:13-61
+63            android:configChanges="orientation|screenSize|keyboardHidden"
+63-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:50:13-74
+64            android:exported="false"
+64-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:48:13-37
+65            android:theme="@style/Theme.GestorArchivos" />
+65-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:49:13-56
+66
+67        <!-- Actividad del visor de texto -->
+68        <activity
+68-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:53:9-57:77
+69            android:name="com.ipn.escom.gestorarchivos.ui.viewer.TextViewerActivity"
+69-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:54:13-57
+70            android:configChanges="orientation|screenSize|keyboardHidden"
+70-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:57:13-74
+71            android:exported="false"
+71-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:55:13-37
+72            android:theme="@style/Theme.GestorArchivos" />
+72-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:56:13-56
+73
+74        <!-- Actividad del visor de imágenes -->
+75        <activity
+75-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:60:9-64:77
+76            android:name="com.ipn.escom.gestorarchivos.ui.viewer.ImageViewerActivity"
+76-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:61:13-58
+77            android:configChanges="orientation|screenSize|keyboardHidden"
+77-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:64:13-74
+78            android:exported="false"
+78-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:62:13-37
+79            android:theme="@style/Theme.GestorArchivos" />
+79-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:63:13-56
+80
+81        <!-- Actividad de configuración -->
+82        <activity
+82-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:67:9-71:66
+83            android:name="com.ipn.escom.gestorarchivos.ui.settings.SettingsActivity"
+83-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:68:13-57
+84            android:exported="false"
+84-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:69:13-37
+85            android:parentActivityName="com.ipn.escom.gestorarchivos.ui.main.MainActivity"
+85-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:71:13-63
+86            android:theme="@style/Theme.GestorArchivos" />
+86-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:70:13-56
+87
+88        <!-- Provider para compartir archivos -->
+89        <provider
+90            android:name="androidx.core.content.FileProvider"
+90-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:75:13-62
+91            android:authorities="com.ipn.escom.gestorarchivos.provider"
+91-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:76:13-60
+92            android:exported="false"
+92-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:77:13-37
+93            android:grantUriPermissions="true" >
+93-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:78:13-47
+94            <meta-data
+94-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:79:13-81:58
+95                android:name="android.support.FILE_PROVIDER_PATHS"
+95-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:80:17-67
+96                android:resource="@xml/provider_paths" />
+96-->C:\Users\palol\OneDrive\Documentos\GitHub\App-Nativa\app\src\main\AndroidManifest.xml:81:17-55
+97        </provider>
+98
+99        <activity
+99-->[pub.devrel:easypermissions:3.0.0] C:\Users\palol\.gradle\caches\transforms-3\c48c99e265963c3f3ad3b19b6d4c6579\transformed\jetified-easypermissions-3.0.0\AndroidManifest.xml:12:9-16:66
+100            android:name="pub.devrel.easypermissions.AppSettingsDialogHolderActivity"
+100-->[pub.devrel:easypermissions:3.0.0] C:\Users\palol\.gradle\caches\transforms-3\c48c99e265963c3f3ad3b19b6d4c6579\transformed\jetified-easypermissions-3.0.0\AndroidManifest.xml:13:13-86
+101            android:exported="false"
+101-->[pub.devrel:easypermissions:3.0.0] C:\Users\palol\.gradle\caches\transforms-3\c48c99e265963c3f3ad3b19b6d4c6579\transformed\jetified-easypermissions-3.0.0\AndroidManifest.xml:14:13-37
+102            android:label=""
+102-->[pub.devrel:easypermissions:3.0.0] C:\Users\palol\.gradle\caches\transforms-3\c48c99e265963c3f3ad3b19b6d4c6579\transformed\jetified-easypermissions-3.0.0\AndroidManifest.xml:15:13-29
+103            android:theme="@style/EasyPermissions.Transparent" />
+103-->[pub.devrel:easypermissions:3.0.0] C:\Users\palol\.gradle\caches\transforms-3\c48c99e265963c3f3ad3b19b6d4c6579\transformed\jetified-easypermissions-3.0.0\AndroidManifest.xml:16:13-63
+104
+105        <provider
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\palol\.gradle\caches\transforms-3\aa47d3078febe345040a91601f37b8f2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+106            android:name="androidx.startup.InitializationProvider"
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\palol\.gradle\caches\transforms-3\aa47d3078febe345040a91601f37b8f2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+107            android:authorities="com.ipn.escom.gestorarchivos.androidx-startup"
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\palol\.gradle\caches\transforms-3\aa47d3078febe345040a91601f37b8f2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+108            android:exported="false" >
+108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\palol\.gradle\caches\transforms-3\aa47d3078febe345040a91601f37b8f2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+109            <meta-data
+109-->[androidx.emoji2:emoji2:1.2.0] C:\Users\palol\.gradle\caches\transforms-3\aa47d3078febe345040a91601f37b8f2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+110                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+110-->[androidx.emoji2:emoji2:1.2.0] C:\Users\palol\.gradle\caches\transforms-3\aa47d3078febe345040a91601f37b8f2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+111                android:value="androidx.startup" />
+111-->[androidx.emoji2:emoji2:1.2.0] C:\Users\palol\.gradle\caches\transforms-3\aa47d3078febe345040a91601f37b8f2\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+112            <meta-data
+112-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\palol\.gradle\caches\transforms-3\cde6a002da6205ae75d703e5a97203d5\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+113                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+113-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\palol\.gradle\caches\transforms-3\cde6a002da6205ae75d703e5a97203d5\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+114                android:value="androidx.startup" />
+114-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\palol\.gradle\caches\transforms-3\cde6a002da6205ae75d703e5a97203d5\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+115            <meta-data
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+116                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+117                android:value="androidx.startup" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+118        </provider>
+119
+120        <uses-library
+120-->[androidx.window:window:1.0.0] C:\Users\palol\.gradle\caches\transforms-3\9b417cc878342006efef20ec1335485c\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+121            android:name="androidx.window.extensions"
+121-->[androidx.window:window:1.0.0] C:\Users\palol\.gradle\caches\transforms-3\9b417cc878342006efef20ec1335485c\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+122            android:required="false" />
+122-->[androidx.window:window:1.0.0] C:\Users\palol\.gradle\caches\transforms-3\9b417cc878342006efef20ec1335485c\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+123        <uses-library
+123-->[androidx.window:window:1.0.0] C:\Users\palol\.gradle\caches\transforms-3\9b417cc878342006efef20ec1335485c\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+124            android:name="androidx.window.sidecar"
+124-->[androidx.window:window:1.0.0] C:\Users\palol\.gradle\caches\transforms-3\9b417cc878342006efef20ec1335485c\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+125            android:required="false" />
+125-->[androidx.window:window:1.0.0] C:\Users\palol\.gradle\caches\transforms-3\9b417cc878342006efef20ec1335485c\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+126
+127        <service
+127-->[androidx.room:room-runtime:2.5.0] C:\Users\palol\.gradle\caches\transforms-3\2679fa472748d7ee0d168c9dd8acf709\transformed\room-runtime-2.5.0\AndroidManifest.xml:24:9-28:63
+128            android:name="androidx.room.MultiInstanceInvalidationService"
+128-->[androidx.room:room-runtime:2.5.0] C:\Users\palol\.gradle\caches\transforms-3\2679fa472748d7ee0d168c9dd8acf709\transformed\room-runtime-2.5.0\AndroidManifest.xml:25:13-74
+129            android:directBootAware="true"
+129-->[androidx.room:room-runtime:2.5.0] C:\Users\palol\.gradle\caches\transforms-3\2679fa472748d7ee0d168c9dd8acf709\transformed\room-runtime-2.5.0\AndroidManifest.xml:26:13-43
+130            android:exported="false" />
+130-->[androidx.room:room-runtime:2.5.0] C:\Users\palol\.gradle\caches\transforms-3\2679fa472748d7ee0d168c9dd8acf709\transformed\room-runtime-2.5.0\AndroidManifest.xml:27:13-37
+131
+132        <receiver
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+133            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+134            android:directBootAware="false"
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+135            android:enabled="true"
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+136            android:exported="true"
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+137            android:permission="android.permission.DUMP" >
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+138            <intent-filter>
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+139                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+139-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+139-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+140            </intent-filter>
+141            <intent-filter>
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+142                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+143            </intent-filter>
+144            <intent-filter>
+144-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+145                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+146            </intent-filter>
+147            <intent-filter>
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+148                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\palol\.gradle\caches\transforms-3\982835a9454fe5259055075171e7dec1\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+149            </intent-filter>
+150        </receiver>
+151    </application>
+152
+153</manifest>
