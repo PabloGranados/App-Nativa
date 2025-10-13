@@ -1,26 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Theme for night mode -->
-    <style name="Theme.GestorArchivos" parent="Theme.Material3.DynamicColors.DayNight">
-        <!-- Customize your theme here. -->
-        <item name="colorPrimary">@color/ipn_primary</item>
-        <item name="colorPrimaryVariant">@color/ipn_primary_variant</item>
-        <item name="colorSecondary">@color/ipn_secondary</item>
-        <item name="colorSecondaryVariant">@color/ipn_secondary_variant</item>
-        <item name="android:colorBackground">@color/ipn_background</item>
-        <item name="colorSurface">@color/ipn_surface</item>
-        <item name="colorError">@color/ipn_error</item>
-        <item name="colorOnPrimary">@color/ipn_on_primary</item>
-        <item name="colorOnSecondary">@color/ipn_on_secondary</item>
-        <item name="colorOnBackground">@color/ipn_on_background</item>
-        <item name="colorOnSurface">@color/ipn_on_surface</item>
-        <item name="colorOnError">@color/ipn_on_error</item>
-        
-        <!-- Status bar -->
-        <item name="android:statusBarColor">@color/ipn_primary_variant</item>
-        <item name="android:windowLightStatusBar">false</item>
-        
-        <!-- Navigation bar -->
-        <item name="android:navigationBarColor">@color/ipn_surface</item>
-    </style>
+<resources>
+    <!-- Theme for night mode - Simplified for Jetpack Compose -->
+    <style name="Theme.GestorDeArchivos" parent="android:Theme.Material.NoActionBar" />
 </resources>

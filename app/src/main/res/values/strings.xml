@@ -1,119 +1,15 @@
 <resources>
-    <!-- Nombre de la aplicación -->
     <string name="app_name">Gestor de Archivos</string>
-    
-    <!-- Navegación -->
-    <string name="navigation_home">Inicio</string>
-    <string name="navigation_explorer">Explorador</string>
-    <string name="navigation_favorites">Favoritos</string>
-    <string name="navigation_recent">Recientes</string>
-    <string name="navigation_settings">Configuración</string>
-    
-    <!-- Explorador de archivos -->
-    <string name="folder">Carpeta</string>
-    <string name="file">Archivo</string>
-    <string name="empty_folder">Esta carpeta está vacía</string>
-    <string name="loading">Cargando...</string>
-    <string name="error_reading_directory">Error al leer el directorio</string>
-    <string name="permission_denied">Permisos denegados</string>
-    
-    <!-- Información de archivos -->
-    <string name="file_size">Tamaño: %1$s</string>
-    <string name="file_modified">Modificado: %1$s</string>
-    <string name="file_type">Tipo: %1$s</string>
-    <string name="file_path">Ruta: %1$s</string>
-    
-    <!-- Acciones de archivos -->
-    <string name="action_open">Abrir</string>
-    <string name="action_copy">Copiar</string>
-    <string name="action_move">Mover</string>
-    <string name="action_delete">Eliminar</string>
-    <string name="action_rename">Renombrar</string>
-    <string name="action_share">Compartir</string>
-    <string name="action_add_favorite">Agregar a favoritos</string>
-    <string name="action_remove_favorite">Quitar de favoritos</string>
-    <string name="action_create_folder">Crear carpeta</string>
-    
-    <!-- Diálogos -->
-    <string name="dialog_create_folder">Crear nueva carpeta</string>
-    <string name="dialog_rename">Renombrar</string>
-    <string name="dialog_delete_confirm">¿Estás seguro de que quieres eliminar este elemento?</string>
-    <string name="dialog_folder_name">Nombre de la carpeta</string>
-    <string name="dialog_new_name">Nuevo nombre</string>
-    <string name="dialog_ok">Aceptar</string>
-    <string name="dialog_cancel">Cancelar</string>
-    <string name="dialog_delete">Eliminar</string>
-    
-    <!-- Mensajes -->
-    <string name="message_folder_created">Carpeta creada exitosamente</string>
-    <string name="message_file_renamed">Archivo renombrado exitosamente</string>
-    <string name="message_file_deleted">Archivo eliminado exitosamente</string>
-    <string name="message_file_copied">Archivo copiado exitosamente</string>
-    <string name="message_file_moved">Archivo movido exitosamente</string>
-    <string name="message_error">Ha ocurrido un error</string>
-    <string name="message_no_app_found">No se encontró una aplicación para abrir este archivo</string>
-    
-    <!-- Permisos -->
-    <string name="permission_storage_title">Permisos de almacenamiento</string>
-    <string name="permission_storage_message">Esta aplicación necesita acceso al almacenamiento para mostrar y gestionar tus archivos.</string>
-    <string name="permission_grant">Conceder permisos</string>
-    <string name="permission_settings">Ir a configuración</string>
-    
-    <!-- Configuración -->
-    <string name="settings_title">Configuración</string>
-    <string name="settings_theme_section">Apariencia</string>
-    <string name="settings_theme_description">Selecciona el tema de la aplicación</string>
-    <string name="settings_view_section">Vista de archivos</string>
-    <string name="settings_behavior_section">Comportamiento</string>
-    <string name="settings_theme">Tema</string>
-    <string name="theme_ipn">Tema IPN (Guinda)</string>
-    <string name="theme_escom">Tema ESCOM (Azul)</string>
-    <string name="theme_system">Seguir sistema</string>
-    <string name="settings_view_mode">Modo de vista</string>
-    <string name="view_mode_list">Lista</string>
-    <string name="view_mode_grid">Cuadrícula</string>
-    <string name="settings_show_hidden_files">Mostrar archivos ocultos</string>
-    <string name="settings_show_hidden_files_description">Incluir archivos y carpetas que comienzan con punto</string>
-    <string name="settings_confirm_delete">Confirmar eliminación</string>
-    <string name="settings_confirm_delete_description">Mostrar diálogo de confirmación antes de eliminar archivos</string>
-    <string name="settings_default_sort">Ordenamiento por defecto</string>
-    <string name="sort_by_name">Por nombre</string>
-    <string name="sort_by_date">Por fecha</string>
-    <string name="sort_by_size">Por tamaño</string>
-    <string name="sort_by_type">Por tipo</string>
-    
-    <!-- Búsqueda -->
-    <string name="search_hint">Buscar archivos...</string>
-    <string name="search_no_results">No se encontraron resultados</string>
-    <string name="search_results">Resultados de búsqueda</string>
-    
-    <!-- Visor de texto -->
-    <string name="text_viewer_title">Visor de texto</string>
-    <string name="text_viewer_error">Error al leer el archivo de texto</string>
-    
-    <!-- Visor de imágenes -->
-    <string name="image_viewer_title">Visor de imágenes</string>
-    <string name="image_viewer_error">Error al cargar la imagen</string>
-    
-    <!-- Favoritos -->
-    <string name="favorites_empty">No tienes archivos favoritos</string>
-    <string name="favorites_added">Agregado a favoritos</string>
-    <string name="favorites_removed">Removido de favoritos</string>
-    
-    <!-- Recientes -->
-    <string name="recent_empty">No hay archivos recientes</string>
-    <string name="recent_clear">Limpiar historial</string>
-    
-    <!-- Unidades de tamaño -->
-    <string name="size_bytes">%1$d B</string>
-    <string name="size_kb">%1$.1f KB</string>
-    <string name="size_mb">%1$.1f MB</string>
-    <string name="size_gb">%1$.1f GB</string>
-    
-    <!-- Accesibilidad -->
-    <string name="cd_file_icon">Icono de archivo</string>
-    <string name="cd_folder_icon">Icono de carpeta</string>
-    <string name="cd_menu_more">Más opciones</string>
-    <string name="cd_back">Regresar</string>
-    <string name="cd_home">Inicio</string>
+    <string name="permission_rationale">Esta aplicación necesita permisos de almacenamiento para explorar y gestionar archivos</string>
+    <string name="grant_permission">Otorgar permisos</string>
+    <string name="search">Buscar</string>
+    <string name="settings">Configuración</string>
+    <string name="create_folder">Nueva carpeta</string>
+    <string name="rename">Renombrar</string>
+    <string name="copy">Copiar</string>
+    <string name="move">Mover</string>
+    <string name="delete">Eliminar</string>
+    <string name="open_with">Abrir con...</string>
+    <string name="favorites">Favoritos</string>
+    <string name="recent_files">Archivos recientes</string>
 </resources>

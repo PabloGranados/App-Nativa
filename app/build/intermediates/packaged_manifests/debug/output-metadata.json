@@ -4,7 +4,7 @@
     "type": "PACKAGED_MANIFESTS",
     "kind": "Directory"
   },
-  "applicationId": "com.ipn.escom.gestorarchivos",
+  "applicationId": "com.escom.gestordearchivos",
   "variantName": "debug",
   "elements": [
     {

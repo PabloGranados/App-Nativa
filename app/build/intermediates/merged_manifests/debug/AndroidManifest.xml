@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.ipn.escom.gestorarchivos"
+    package="com.escom.gestordearchivos"
     android:versionCode="1"
     android:versionName="1.0" >
 
@@ -8,32 +8,29 @@
         android:minSdkVersion="24"
         android:targetSdkVersion="34" />
 
-    <!-- Permisos de almacenamiento -->
-    <!-- Para Android 10 y anteriores -->
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <!-- Permisos para Android 9 y anteriores -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
     <uses-permission
         android:name="android.permission.WRITE_EXTERNAL_STORAGE"
-        android:maxSdkVersion="29" />
+        android:maxSdkVersion="32" />
 
-    <!-- Para Android 11+ (Scoped Storage) -->
+    <!-- Permisos para Android 13+ (API 33+) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <!-- Permiso para gestión completa de archivos (Android 11+) -->
     <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
 
-    <!-- Permiso para acceder a todos los archivos en Android 11+ -->
-    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
-
-    <!-- Características requeridas -->
-    <uses-feature
-        android:name="android.software.file_management"
-        android:required="false" />
-
     <permission
-        android:name="com.ipn.escom.gestorarchivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:name="com.escom.gestordearchivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature" />
 
-    <uses-permission android:name="com.ipn.escom.gestorarchivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <uses-permission android:name="com.escom.gestordearchivos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 
     <application
-        android:name="com.ipn.escom.gestorarchivos.GestorArchivosApplication"
         android:allowBackup="true"
         android:appComponentFactory="androidx.core.app.CoreComponentFactory"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -43,13 +40,28 @@
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:requestLegacyExternalStorage="true"
-        android:theme="@style/Theme.GestorArchivos" >
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:testOnly="true"
+        android:theme="@style/Theme.GestorDeArchivos" >
 
-        <!-- Actividad principal -->
+        <!-- FileProvider para compartir archivos -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.escom.gestordearchivos.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true" >
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
         <activity
-            android:name="com.ipn.escom.gestorarchivos.ui.main.MainActivity"
+            android:name="com.escom.gestordearchivos.MainActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="true"
-            android:theme="@style/Theme.GestorArchivos" >
+            android:label="@string/app_name"
+            android:theme="@style/Theme.GestorDeArchivos" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -57,54 +69,9 @@
             </intent-filter>
         </activity>
 
-        <!-- Actividad del explorador de archivos -->
-        <activity
-            android:name="com.ipn.escom.gestorarchivos.ui.explorer.FileExplorerActivity"
-            android:configChanges="orientation|screenSize|keyboardHidden"
-            android:exported="false"
-            android:theme="@style/Theme.GestorArchivos" />
-
-        <!-- Actividad del visor de texto -->
-        <activity
-            android:name="com.ipn.escom.gestorarchivos.ui.viewer.TextViewerActivity"
-            android:configChanges="orientation|screenSize|keyboardHidden"
-            android:exported="false"
-            android:theme="@style/Theme.GestorArchivos" />
-
-        <!-- Actividad del visor de imágenes -->
-        <activity
-            android:name="com.ipn.escom.gestorarchivos.ui.viewer.ImageViewerActivity"
-            android:configChanges="orientation|screenSize|keyboardHidden"
-            android:exported="false"
-            android:theme="@style/Theme.GestorArchivos" />
-
-        <!-- Actividad de configuración -->
-        <activity
-            android:name="com.ipn.escom.gestorarchivos.ui.settings.SettingsActivity"
-            android:exported="false"
-            android:parentActivityName="com.ipn.escom.gestorarchivos.ui.main.MainActivity"
-            android:theme="@style/Theme.GestorArchivos" />
-
-        <!-- Provider para compartir archivos -->
-        <provider
-            android:name="androidx.core.content.FileProvider"
-            android:authorities="com.ipn.escom.gestorarchivos.provider"
-            android:exported="false"
-            android:grantUriPermissions="true" >
-            <meta-data
-                android:name="android.support.FILE_PROVIDER_PATHS"
-                android:resource="@xml/provider_paths" />
-        </provider>
-
-        <activity
-            android:name="pub.devrel.easypermissions.AppSettingsDialogHolderActivity"
-            android:exported="false"
-            android:label=""
-            android:theme="@style/EasyPermissions.Transparent" />
-
         <provider
             android:name="androidx.startup.InitializationProvider"
-            android:authorities="com.ipn.escom.gestorarchivos.androidx-startup"
+            android:authorities="com.escom.gestordearchivos.androidx-startup"
             android:exported="false" >
             <meta-data
                 android:name="androidx.emoji2.text.EmojiCompatInitializer"
@@ -117,12 +84,12 @@
                 android:value="androidx.startup" />
         </provider>
 
-        <uses-library
-            android:name="androidx.window.extensions"
-            android:required="false" />
-        <uses-library
-            android:name="androidx.window.sidecar"
-            android:required="false" />
+        <activity
+            android:name="androidx.activity.ComponentActivity"
+            android:exported="true" />
+        <activity
+            android:name="androidx.compose.ui.tooling.PreviewActivity"
+            android:exported="true" />
 
         <service
             android:name="androidx.room.MultiInstanceInvalidationService"

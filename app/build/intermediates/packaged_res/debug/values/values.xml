@@ -1,45 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
-    <color name="divider">#1F000000</color>
-    <color name="escom_background">#FFFFFF</color>
-    <color name="escom_error">#B00020</color>
-    <color name="escom_on_background">#000000</color>
-    <color name="escom_on_error">#FFFFFF</color>
-    <color name="escom_on_primary">#FFFFFF</color>
-    <color name="escom_on_secondary">#FFFFFF</color>
-    <color name="escom_on_surface">#000000</color>
-    <color name="escom_primary">#003D6D</color>
-    <color name="escom_primary_variant">#002A4B</color>
-    <color name="escom_secondary">#4A6B8A</color>
-    <color name="escom_secondary_variant">#36526C</color>
-    <color name="escom_surface">#F5F5F5</color>
-    <color name="file_archive">#607D8B</color>
-    <color name="file_audio">#FF5722</color>
-    <color name="file_document">#795548</color>
-    <color name="file_folder">#FFC107</color>
-    <color name="file_image">#2196F3</color>
-    <color name="file_text">#4CAF50</color>
-    <color name="file_unknown">#9E9E9E</color>
-    <color name="file_video">#9C27B0</color>
-    <color name="gray_dark">#424242</color>
-    <color name="gray_light">#F5F5F5</color>
-    <color name="gray_medium">#9E9E9E</color>
-    <color name="ipn_background">#FFFFFF</color>
-    <color name="ipn_error">#B00020</color>
-    <color name="ipn_on_background">#000000</color>
-    <color name="ipn_on_error">#FFFFFF</color>
-    <color name="ipn_on_primary">#FFFFFF</color>
-    <color name="ipn_on_secondary">#FFFFFF</color>
-    <color name="ipn_on_surface">#000000</color>
-    <color name="ipn_primary">#6B2E5F</color>
-    <color name="ipn_primary_variant">#4A1F42</color>
-    <color name="ipn_secondary">#8E6B85</color>
-    <color name="ipn_secondary_variant">#705667</color>
-    <color name="ipn_surface">#F5F5F5</color>
-    <color name="ripple_light">#1F000000</color>
-    <color name="selected_item">#1A000000</color>
-    <color name="transparent">#00000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
     <color name="white">#FFFFFFFF</color>
     <dimen name="activity_horizontal_margin">16dp</dimen>
     <dimen name="activity_vertical_margin">16dp</dimen>
@@ -63,175 +29,18 @@
     <dimen name="text_size_medium">14sp</dimen>
     <dimen name="text_size_small">12sp</dimen>
     <dimen name="text_size_title">18sp</dimen>
-    <string name="action_add_favorite">Agregar a favoritos</string>
-    <string name="action_copy">Copiar</string>
-    <string name="action_create_folder">Crear carpeta</string>
-    <string name="action_delete">Eliminar</string>
-    <string name="action_move">Mover</string>
-    <string name="action_open">Abrir</string>
-    <string name="action_remove_favorite">Quitar de favoritos</string>
-    <string name="action_rename">Renombrar</string>
-    <string name="action_share">Compartir</string>
     <string name="app_name">Gestor de Archivos</string>
-    <string name="cd_back">Regresar</string>
-    <string name="cd_file_icon">Icono de archivo</string>
-    <string name="cd_folder_icon">Icono de carpeta</string>
-    <string name="cd_home">Inicio</string>
-    <string name="cd_menu_more">Más opciones</string>
-    <string name="dialog_cancel">Cancelar</string>
-    <string name="dialog_create_folder">Crear nueva carpeta</string>
-    <string name="dialog_delete">Eliminar</string>
-    <string name="dialog_delete_confirm">¿Estás seguro de que quieres eliminar este elemento?</string>
-    <string name="dialog_folder_name">Nombre de la carpeta</string>
-    <string name="dialog_new_name">Nuevo nombre</string>
-    <string name="dialog_ok">Aceptar</string>
-    <string name="dialog_rename">Renombrar</string>
-    <string name="empty_folder">Esta carpeta está vacía</string>
-    <string name="error_reading_directory">Error al leer el directorio</string>
-    <string name="favorites_added">Agregado a favoritos</string>
-    <string name="favorites_empty">No tienes archivos favoritos</string>
-    <string name="favorites_removed">Removido de favoritos</string>
-    <string name="file">Archivo</string>
-    <string name="file_modified">Modificado: %1$s</string>
-    <string name="file_path">Ruta: %1$s</string>
-    <string name="file_size">Tamaño: %1$s</string>
-    <string name="file_type">Tipo: %1$s</string>
-    <string name="folder">Carpeta</string>
-    <string name="image_viewer_error">Error al cargar la imagen</string>
-    <string name="image_viewer_title">Visor de imágenes</string>
-    <string name="loading">Cargando...</string>
-    <string name="message_error">Ha ocurrido un error</string>
-    <string name="message_file_copied">Archivo copiado exitosamente</string>
-    <string name="message_file_deleted">Archivo eliminado exitosamente</string>
-    <string name="message_file_moved">Archivo movido exitosamente</string>
-    <string name="message_file_renamed">Archivo renombrado exitosamente</string>
-    <string name="message_folder_created">Carpeta creada exitosamente</string>
-    <string name="message_no_app_found">No se encontró una aplicación para abrir este archivo</string>
-    <string name="navigation_explorer">Explorador</string>
-    <string name="navigation_favorites">Favoritos</string>
-    <string name="navigation_home">Inicio</string>
-    <string name="navigation_recent">Recientes</string>
-    <string name="navigation_settings">Configuración</string>
-    <string name="permission_denied">Permisos denegados</string>
-    <string name="permission_grant">Conceder permisos</string>
-    <string name="permission_settings">Ir a configuración</string>
-    <string name="permission_storage_message">Esta aplicación necesita acceso al almacenamiento para mostrar y gestionar tus archivos.</string>
-    <string name="permission_storage_title">Permisos de almacenamiento</string>
-    <string name="recent_clear">Limpiar historial</string>
-    <string name="recent_empty">No hay archivos recientes</string>
-    <string name="search_hint">Buscar archivos...</string>
-    <string name="search_no_results">No se encontraron resultados</string>
-    <string name="search_results">Resultados de búsqueda</string>
-    <string name="settings_behavior_section">Comportamiento</string>
-    <string name="settings_confirm_delete">Confirmar eliminación</string>
-    <string name="settings_confirm_delete_description">Mostrar diálogo de confirmación antes de eliminar archivos</string>
-    <string name="settings_default_sort">Ordenamiento por defecto</string>
-    <string name="settings_show_hidden_files">Mostrar archivos ocultos</string>
-    <string name="settings_show_hidden_files_description">Incluir archivos y carpetas que comienzan con punto</string>
-    <string name="settings_theme">Tema</string>
-    <string name="settings_theme_description">Selecciona el tema de la aplicación</string>
-    <string name="settings_theme_section">Apariencia</string>
-    <string name="settings_title">Configuración</string>
-    <string name="settings_view_mode">Modo de vista</string>
-    <string name="settings_view_section">Vista de archivos</string>
-    <string name="size_bytes">%1$d B</string>
-    <string name="size_gb">%1$.1f GB</string>
-    <string name="size_kb">%1$.1f KB</string>
-    <string name="size_mb">%1$.1f MB</string>
-    <string name="sort_by_date">Por fecha</string>
-    <string name="sort_by_name">Por nombre</string>
-    <string name="sort_by_size">Por tamaño</string>
-    <string name="sort_by_type">Por tipo</string>
-    <string name="text_viewer_error">Error al leer el archivo de texto</string>
-    <string name="text_viewer_title">Visor de texto</string>
-    <string name="theme_escom">Tema ESCOM (Azul)</string>
-    <string name="theme_ipn">Tema IPN (Guinda)</string>
-    <string name="theme_system">Seguir sistema</string>
-    <string name="view_mode_grid">Cuadrícula</string>
-    <string name="view_mode_list">Lista</string>
-    <style name="TextAppearance.GestorArchivos.Body" parent="TextAppearance.Material3.BodyMedium">
-        <item name="android:textColor">?attr/colorOnBackground</item>
-    </style>
-    <style name="TextAppearance.GestorArchivos.Caption" parent="TextAppearance.Material3.BodySmall">
-        <item name="android:textColor">?attr/colorOnSurface</item>
-        <item name="android:alpha">0.6</item>
-    </style>
-    <style name="TextAppearance.GestorArchivos.Headline" parent="TextAppearance.Material3.HeadlineSmall">
-        <item name="android:textColor">?attr/colorOnBackground</item>
-    </style>
-    <style name="Theme.GestorArchivos" parent="Theme.Material3.DynamicColors.DayNight">
-        
-        <item name="colorPrimary">@color/ipn_primary</item>
-        <item name="colorPrimaryVariant">@color/ipn_primary_variant</item>
-        <item name="colorSecondary">@color/ipn_secondary</item>
-        <item name="colorSecondaryVariant">@color/ipn_secondary_variant</item>
-        <item name="android:colorBackground">@color/ipn_background</item>
-        <item name="colorSurface">@color/ipn_surface</item>
-        <item name="colorError">@color/ipn_error</item>
-        <item name="colorOnPrimary">@color/ipn_on_primary</item>
-        <item name="colorOnSecondary">@color/ipn_on_secondary</item>
-        <item name="colorOnBackground">@color/ipn_on_background</item>
-        <item name="colorOnSurface">@color/ipn_on_surface</item>
-        <item name="colorOnError">@color/ipn_on_error</item>
-        
-        
-        <item name="android:statusBarColor">@color/ipn_primary_variant</item>
-        <item name="android:windowLightStatusBar">false</item>
-        
-        
-        <item name="android:navigationBarColor">@color/ipn_surface</item>
-    </style>
-    <style name="Theme.GestorArchivos.Button" parent="Widget.Material3.Button">
-        <item name="backgroundTint">?attr/colorPrimary</item>
-        <item name="android:textColor">?attr/colorOnPrimary</item>
-    </style>
-    <style name="Theme.GestorArchivos.Card" parent="Widget.Material3.CardView.Filled">
-        <item name="cardCornerRadius">8dp</item>
-        <item name="cardElevation">4dp</item>
-        <item name="cardBackgroundColor">?attr/colorSurface</item>
-    </style>
-    <style name="Theme.GestorArchivos.ESCOM" parent="Theme.Material3.DynamicColors.DayNight">
-        <item name="colorPrimary">@color/escom_primary</item>
-        <item name="colorPrimaryVariant">@color/escom_primary_variant</item>
-        <item name="colorSecondary">@color/escom_secondary</item>
-        <item name="colorSecondaryVariant">@color/escom_secondary_variant</item>
-        <item name="android:colorBackground">@color/escom_background</item>
-        <item name="colorSurface">@color/escom_surface</item>
-        <item name="colorError">@color/escom_error</item>
-        <item name="colorOnPrimary">@color/escom_on_primary</item>
-        <item name="colorOnSecondary">@color/escom_on_secondary</item>
-        <item name="colorOnBackground">@color/escom_on_background</item>
-        <item name="colorOnSurface">@color/escom_on_surface</item>
-        <item name="colorOnError">@color/escom_on_error</item>
-        
-        <item name="android:statusBarColor">@color/escom_primary_variant</item>
-        <item name="android:windowLightStatusBar">false</item>
-        <item name="android:navigationBarColor">@color/escom_surface</item>
-    </style>
-    <style name="Theme.GestorArchivos.FAB" parent="Widget.Material3.FloatingActionButton.Primary">
-        <item name="backgroundTint">?attr/colorSecondary</item>
-        <item name="tint">?attr/colorOnSecondary</item>
-    </style>
-    <style name="Theme.GestorArchivos.IPN" parent="Theme.Material3.DynamicColors.DayNight">
-        <item name="colorPrimary">@color/ipn_primary</item>
-        <item name="colorPrimaryVariant">@color/ipn_primary_variant</item>
-        <item name="colorSecondary">@color/ipn_secondary</item>
-        <item name="colorSecondaryVariant">@color/ipn_secondary_variant</item>
-        <item name="android:colorBackground">@color/ipn_background</item>
-        <item name="colorSurface">@color/ipn_surface</item>
-        <item name="colorError">@color/ipn_error</item>
-        <item name="colorOnPrimary">@color/ipn_on_primary</item>
-        <item name="colorOnSecondary">@color/ipn_on_secondary</item>
-        <item name="colorOnBackground">@color/ipn_on_background</item>
-        <item name="colorOnSurface">@color/ipn_on_surface</item>
-        <item name="colorOnError">@color/ipn_on_error</item>
-        
-        <item name="android:statusBarColor">@color/ipn_primary_variant</item>
-        <item name="android:windowLightStatusBar">false</item>
-        <item name="android:navigationBarColor">@color/ipn_surface</item>
-    </style>
-    <style name="Theme.GestorArchivos.Toolbar" parent="Widget.Material3.Toolbar">
-        <item name="titleTextColor">@color/white</item>
-        <item name="subtitleTextColor">@color/white</item>
-    </style>
+    <string name="copy">Copiar</string>
+    <string name="create_folder">Nueva carpeta</string>
+    <string name="delete">Eliminar</string>
+    <string name="favorites">Favoritos</string>
+    <string name="grant_permission">Otorgar permisos</string>
+    <string name="move">Mover</string>
+    <string name="open_with">Abrir con...</string>
+    <string name="permission_rationale">Esta aplicación necesita permisos de almacenamiento para explorar y gestionar archivos</string>
+    <string name="recent_files">Archivos recientes</string>
+    <string name="rename">Renombrar</string>
+    <string name="search">Buscar</string>
+    <string name="settings">Configuración</string>
+    <style name="Theme.GestorDeArchivos" parent="android:Theme.Material.Light.NoActionBar"/>
 </resources>

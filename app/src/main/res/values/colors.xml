@@ -1,53 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Tema IPN (Guinda) - Modo Claro -->
-    <color name="ipn_primary">#6B2E5F</color>
-    <color name="ipn_primary_variant">#4A1F42</color>
-    <color name="ipn_secondary">#8E6B85</color>
-    <color name="ipn_secondary_variant">#705667</color>
-    <color name="ipn_background">#FFFFFF</color>
-    <color name="ipn_surface">#F5F5F5</color>
-    <color name="ipn_error">#B00020</color>
-    <color name="ipn_on_primary">#FFFFFF</color>
-    <color name="ipn_on_secondary">#FFFFFF</color>
-    <color name="ipn_on_background">#000000</color>
-    <color name="ipn_on_surface">#000000</color>
-    <color name="ipn_on_error">#FFFFFF</color>
-    
-    <!-- Tema ESCOM (Azul) - Modo Claro -->
-    <color name="escom_primary">#003D6D</color>
-    <color name="escom_primary_variant">#002A4B</color>
-    <color name="escom_secondary">#4A6B8A</color>
-    <color name="escom_secondary_variant">#36526C</color>
-    <color name="escom_background">#FFFFFF</color>
-    <color name="escom_surface">#F5F5F5</color>
-    <color name="escom_error">#B00020</color>
-    <color name="escom_on_primary">#FFFFFF</color>
-    <color name="escom_on_secondary">#FFFFFF</color>
-    <color name="escom_on_background">#000000</color>
-    <color name="escom_on_surface">#000000</color>
-    <color name="escom_on_error">#FFFFFF</color>
-    
-    <!-- Colores comunes -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="gray_light">#F5F5F5</color>
-    <color name="gray_medium">#9E9E9E</color>
-    <color name="gray_dark">#424242</color>
-    <color name="transparent">#00000000</color>
-    
-    <!-- Colores para tipos de archivos -->
-    <color name="file_folder">#FFC107</color>
-    <color name="file_text">#4CAF50</color>
-    <color name="file_image">#2196F3</color>
-    <color name="file_video">#9C27B0</color>
-    <color name="file_audio">#FF5722</color>
-    <color name="file_document">#795548</color>
-    <color name="file_archive">#607D8B</color>
-    <color name="file_unknown">#9E9E9E</color>
-    
-    <!-- Estados -->
-    <color name="selected_item">#1A000000</color>
-    <color name="ripple_light">#1F000000</color>
-    <color name="divider">#1F000000</color>
 </resources>
