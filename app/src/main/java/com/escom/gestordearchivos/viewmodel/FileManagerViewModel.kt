@@ -1,6 +1,7 @@
 package com.escom.gestordearchivos.viewmodel
 
 import android.app.Application
+import android.util.Log
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.escom.gestordearchivos.data.database.FavoriteFileEntity
@@ -54,7 +55,10 @@ class FileManagerViewModel(application: Application) : AndroidViewModel(applicat
     val isGridView: StateFlow<Boolean> = _isGridView.asStateFlow()
 
     init {
-        loadFiles(repository.getRootDirectory())
+        val rootDir = repository.getRootDirectory()
+        Log.d("FileManagerViewModel", "Directorio raíz inicial: ${rootDir.absolutePath}")
+        Log.d("FileManagerViewModel", "Existe: ${rootDir.exists()}, Legible: ${rootDir.canRead()}")
+        loadFiles(rootDir)
     }
 
     /**
@@ -69,13 +73,18 @@ class FileManagerViewModel(application: Application) : AndroidViewModel(applicat
         viewModelScope.launch {
             _isLoading.value = true
             _errorMessage.value = null
+            
+            Log.d("FileManagerViewModel", "Cargando archivos de: ${directory.absolutePath}")
+            Log.d("FileManagerViewModel", "Existe: ${directory.exists()}, Es directorio: ${directory.isDirectory}, Legible: ${directory.canRead()}")
 
             repository.listFiles(directory).fold(
                 onSuccess = { files ->
+                    Log.d("FileManagerViewModel", "Archivos cargados: ${files.size}")
                     _fileList.value = files
                     _currentDirectory.value = directory
                 },
                 onFailure = { exception ->
+                    Log.e("FileManagerViewModel", "Error al cargar archivos", exception)
                     _errorMessage.value = exception.message ?: "Error al cargar archivos"
                 }
             )

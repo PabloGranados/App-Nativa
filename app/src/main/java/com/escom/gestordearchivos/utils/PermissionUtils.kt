@@ -48,16 +48,16 @@ object PermissionUtils {
      */
     fun hasStoragePermissions(context: Context): Boolean {
         return when {
-            Build.VERSION.SDK_INT >= Build.VERSION_CODES.R -> {
-                // Android 11+ - Verificar MANAGE_EXTERNAL_STORAGE
-                Environment.isExternalStorageManager()
-            }
             Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU -> {
-                // Android 13+ - Verificar permisos granulares
+                // Android 13+ (API 33+) - Verificar permisos granulares
                 getRequiredPermissions().all { permission ->
                     ContextCompat.checkSelfPermission(context, permission) == 
                         PackageManager.PERMISSION_GRANTED
                 }
+            }
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.R -> {
+                // Android 11-12 (API 30-32) - Verificar MANAGE_EXTERNAL_STORAGE
+                Environment.isExternalStorageManager()
             }
             else -> {
                 // Android 10 y anteriores - Verificar permisos tradicionales

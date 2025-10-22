@@ -28,6 +28,8 @@ fun FileExplorerScreen(
     viewModel: FileManagerViewModel = viewModel(),
     onNavigateToViewer: (FileItem) -> Unit,
     onToggleTheme: () -> Unit,
+    onToggleThemeMode: () -> Unit,
+    currentThemeMode: com.escom.gestordearchivos.ui.theme.ThemeMode,
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
@@ -83,6 +85,8 @@ fun FileExplorerScreen(
                     },
                     onToggleViewMode = { viewModel.toggleViewMode() },
                     onToggleTheme = onToggleTheme,
+                    onToggleThemeMode = onToggleThemeMode,
+                    currentThemeMode = currentThemeMode,
                     onOpenSettings = { /* TODO: Implementar configuración */ },
                     isGridView = isGridView
                 )

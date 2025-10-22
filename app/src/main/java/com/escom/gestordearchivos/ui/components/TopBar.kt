@@ -11,6 +11,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.escom.gestordearchivos.ui.theme.ThemeMode
 import java.io.File
 
 /**
@@ -26,6 +27,8 @@ fun FileManagerTopBar(
     onSearchActiveChange: (Boolean) -> Unit,
     onToggleViewMode: () -> Unit,
     onToggleTheme: () -> Unit,
+    onToggleThemeMode: () -> Unit,
+    currentThemeMode: ThemeMode,
     onOpenSettings: () -> Unit,
     isGridView: Boolean,
     modifier: Modifier = Modifier
@@ -56,8 +59,24 @@ fun FileManagerTopBar(
                         contentDescription = "Cambiar vista"
                     )
                 }
+                // Botón para cambiar modo claro/oscuro
+                IconButton(onClick = onToggleThemeMode) {
+                    Icon(
+                        when (currentThemeMode) {
+                            ThemeMode.SYSTEM -> Icons.Default.Brightness4
+                            ThemeMode.LIGHT -> Icons.Default.LightMode
+                            ThemeMode.DARK -> Icons.Default.DarkMode
+                        },
+                        contentDescription = when (currentThemeMode) {
+                            ThemeMode.SYSTEM -> "Modo automático"
+                            ThemeMode.LIGHT -> "Modo claro"
+                            ThemeMode.DARK -> "Modo oscuro"
+                        }
+                    )
+                }
+                // Botón para cambiar esquema de color (Guinda/Azul)
                 IconButton(onClick = onToggleTheme) {
-                    Icon(Icons.Default.Palette, contentDescription = "Cambiar tema")
+                    Icon(Icons.Default.Palette, contentDescription = "Cambiar esquema de color")
                 }
                 IconButton(onClick = onOpenSettings) {
                     Icon(Icons.Default.MoreVert, contentDescription = "Más opciones")

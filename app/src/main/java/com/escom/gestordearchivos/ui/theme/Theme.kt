@@ -24,6 +24,15 @@ enum class AppTheme {
     AZUL_ESCOM
 }
 
+/**
+ * Modo de tema (Sistema, Claro, Oscuro)
+ */
+enum class ThemeMode {
+    SYSTEM,  // Sigue la configuración del sistema
+    LIGHT,   // Siempre modo claro
+    DARK     // Siempre modo oscuro
+}
+
 // Esquema de colores para tema Guinda IPN (Modo claro)
 private val GuindaLightColorScheme = lightColorScheme(
     primary = GuindaIPN,
@@ -107,10 +116,18 @@ private val AzulDarkColorScheme = darkColorScheme(
 @Composable
 fun FileManagerTheme(
     selectedTheme: AppTheme = AppTheme.GUINDA_IPN,
-    darkTheme: Boolean = isSystemInDarkTheme(),
+    themeMode: ThemeMode = ThemeMode.SYSTEM,
     dynamicColor: Boolean = false, // Deshabilitado por defecto para usar temas personalizados
     content: @Composable () -> Unit
 ) {
+    // Determinar si usar tema oscuro basado en el modo seleccionado
+    val systemInDarkTheme = isSystemInDarkTheme()
+    val darkTheme = when (themeMode) {
+        ThemeMode.SYSTEM -> systemInDarkTheme
+        ThemeMode.LIGHT -> false
+        ThemeMode.DARK -> true
+    }
+    
     val colorScheme = when {
         dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
             val context = LocalContext.current

@@ -24,6 +24,7 @@ import com.escom.gestordearchivos.ui.screens.FileExplorerScreen
 import com.escom.gestordearchivos.ui.screens.FileViewerScreen
 import com.escom.gestordearchivos.ui.theme.AppTheme
 import com.escom.gestordearchivos.ui.theme.FileManagerTheme
+import com.escom.gestordearchivos.ui.theme.ThemeMode
 import com.escom.gestordearchivos.utils.PermissionUtils
 import com.escom.gestordearchivos.viewmodel.FileManagerViewModel
 import com.google.accompanist.permissions.ExperimentalPermissionsApi
@@ -46,11 +47,11 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             var currentTheme by remember { mutableStateOf(AppTheme.GUINDA_IPN) }
-            val darkTheme = isSystemInDarkTheme()
+            var themeMode by remember { mutableStateOf(ThemeMode.SYSTEM) }
 
             FileManagerTheme(
                 selectedTheme = currentTheme,
-                darkTheme = darkTheme
+                themeMode = themeMode
             ) {
                 val hasStoragePermission = PermissionUtils.hasStoragePermissions(this)
 
@@ -61,7 +62,15 @@ class MainActivity : ComponentActivity() {
                                 AppTheme.GUINDA_IPN -> AppTheme.AZUL_ESCOM
                                 AppTheme.AZUL_ESCOM -> AppTheme.GUINDA_IPN
                             }
-                        }
+                        },
+                        onToggleThemeMode = {
+                            themeMode = when (themeMode) {
+                                ThemeMode.SYSTEM -> ThemeMode.LIGHT
+                                ThemeMode.LIGHT -> ThemeMode.DARK
+                                ThemeMode.DARK -> ThemeMode.SYSTEM
+                            }
+                        },
+                        currentThemeMode = themeMode
                     )
                 } else {
                     PermissionRequestScreen(
@@ -91,6 +100,8 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun FileManagerApp(
     onToggleTheme: () -> Unit,
+    onToggleThemeMode: () -> Unit,
+    currentThemeMode: ThemeMode,
     modifier: Modifier = Modifier
 ) {
     val navController = rememberNavController()
@@ -107,7 +118,9 @@ fun FileManagerApp(
                     selectedFile = fileItem
                     navController.navigate("viewer")
                 },
-                onToggleTheme = onToggleTheme
+                onToggleTheme = onToggleTheme,
+                onToggleThemeMode = onToggleThemeMode,
+                currentThemeMode = currentThemeMode
             )
         }
 
